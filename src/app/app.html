@@ -1,0 +1,18 @@
+<h1>College Name: {{ name }}</h1>
+
+<input type="text" placeholder="Enter location" [(ngModel)]="location">
+
+
+<h2>Location: {{ location }}</h2>
+
+<h2>Message  {{ message }}</h2>
+<button (click)="showMessage()">Click Me</button>
+
+<h2>Toggling the button</h2>
+<button (click)="toggleCourses()">Toggle Button</button>
+
+<ul *ngIf="showCourses">
+  <li *ngFor="let course of courses">
+    {{ course }}
+  </li>
+</ul>
